@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Muhammad Rohan 👋
 
-<!--
-**WorkzbyRohan/WorkzbyRohan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Computer Science Student @ FAST-NUCES  
+💻 Aspiring Software Engineer  
+🚀 Backend Developer (Laravel & NestJS)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- 💻 Languages: C++, SQL, JavaScript
+- ⚙️ Backend: Laravel, NestJS, Node.js
+- 🗄️ Databases: MongoDB, MySQL
+- 🧠 Concepts: Data Structures & Algorithms, OOP
+
+---
+
+## 📌 Projects
+- 🔹 Social Media Application (C++)
+- 🔹 Student Flex Management System
+- 🔹 Notepad Console Application (DSA)
+- 🔹 Word Catcher Game (Assembly 8086)
+
+---
+
+## 📈 What I'm Working On
+- Improving backend development skills
+- Learning scalable system design
+- Practicing Data Structures & Algorithms
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/muhammad-rohan-9466a2293/
+- Email: rohanravian27@gmail.com
+
+---
+
+⭐ Always learning, building, and improving!
